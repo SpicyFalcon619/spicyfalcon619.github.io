@@ -2,14 +2,16 @@
 
 import { useState, type FormEvent } from 'react';
 
-const ENDPOINT = 'https://formspree.io/f/myzdbzdy';
+// A small Google Apps Script in the owner's own Google account; it emails the message straight to the inbox.
+const ENDPOINT =
+  'https://script.google.com/macros/s/AKfycbzy9apG8lUoBr5yMDQxiZWivbJu2w7L69ISmzk-sHdYLXlzRwwweZlClxsmKnuJgXGaZg/exec';
 const EMAIL = 'a.marufhossain619@gmail.com';
 
 type Status = 'idle' | 'sending' | 'sent' | 'error';
 
 /**
  * Sends the message in the background and answers on this page, so the visitor never leaves the
- * site. Formspree still delivers it to the same inbox; only the redirect to its own page is gone.
+ * site. The message goes to the owner's own mailer (no form service in between).
  */
 export default function ContactForm() {
   const [status, setStatus] = useState<Status>('idle');
@@ -25,12 +27,10 @@ export default function ContactForm() {
 
     setStatus('sending');
     try {
-      const response = await fetch(ENDPOINT, {
-        method: 'POST',
-        body: data,
-        headers: { Accept: 'application/json' },
-      });
-      if (!response.ok) throw new Error(`Form service answered ${response.status}`);
+      // No custom headers on purpose: a plain form post needs no cross-origin pre-check.
+      const response = await fetch(ENDPOINT, { method: 'POST', body: data });
+      const result = (await response.json()) as { ok?: boolean };
+      if (!response.ok || !result.ok) throw new Error('The mailer did not accept the message');
       form.reset();
       setStatus('sent');
     } catch {
