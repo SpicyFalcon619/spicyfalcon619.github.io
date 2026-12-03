@@ -19,6 +19,15 @@ export function LinkedInIcon({ size = 18, className }: IconProps) {
   );
 }
 
+export function OrcidIcon({ size = 18, className }: IconProps) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" className={className} {...base}>
+      <circle cx="12" cy="12" r="8.5" />
+      <path d="M9.2 10.4v5.2M9.2 8v.02M12.2 10.4v5.2h1.4a2.6 2.6 0 0 0 0-5.2z" />
+    </svg>
+  );
+}
+
 export function InstagramIcon({ size = 18, className }: IconProps) {
   return (
     <svg width={size} height={size} viewBox="0 0 24 24" className={className} {...base}>
