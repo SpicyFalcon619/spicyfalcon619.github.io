@@ -565,6 +565,20 @@ section:not(:first-of-type)::before {
 .contact-form-min button:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 0 var(--accent-2); }
 .contact-form-min button:active { transform: translate(3px, 3px); box-shadow: 2px 2px 0 0 var(--accent-2); }
 
+/* Background-send states: nothing leaves the page. */
+.contact-trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.contact-form-footer { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; }
+.contact-form-min button:disabled { opacity: 0.65; cursor: progress; transform: none; box-shadow: 3px 3px 0 0 var(--accent-2); }
+.contact-form-error { margin: 0; font-size: 14px; color: var(--muted); }
+.contact-form-error[hidden] { display: none; }
+.contact-form-error a { color: var(--accent); text-underline-offset: 3px; }
+
+.contact-sent { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 18px 0 4px; border-top: 2px solid var(--accent); }
+.contact-sent-title { margin: 0; font-size: 1.25rem; font-weight: 700; letter-spacing: -0.01em; }
+.contact-sent-text { margin: 0; color: var(--muted); font-size: 15px; }
+.contact-again { margin-top: 8px; background: none; border: none; padding: 0; color: var(--accent); font-family: var(--font-mono); font-size: 13px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+
+
 @media (max-width: 760px) {
   .contact-row { grid-template-columns: 1fr; }
   .contact-form-min { grid-template-columns: 1fr; }

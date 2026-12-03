@@ -2,6 +2,7 @@
 
 import ScrollReveal from './ScrollReveal';
 import MagneticButton from './MagneticButton';
+import ContactForm from './ContactForm';
 import { GitHubIcon, LinkedInIcon, InstagramIcon, MailIcon, OrcidIcon, CapIcon } from './Icons';
 
 export default function ContactCTA() {
@@ -40,12 +41,7 @@ export default function ContactCTA() {
           </div>
         </div>
 
-        <form action="https://formspree.io/f/myzdbzdy" method="POST" className="contact-form-min">
-          <input type="text" name="name" placeholder="Name" required />
-          <input type="email" name="email" placeholder="Email" required />
-          <textarea className="full" name="message" placeholder="Message" rows={3} required></textarea>
-          <button type="submit">Send &rarr;</button>
-        </form>
+        <ContactForm />
       </div>
     </ScrollReveal>
   );
