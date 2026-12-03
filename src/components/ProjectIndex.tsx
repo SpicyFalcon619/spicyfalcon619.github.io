@@ -37,7 +37,7 @@ const PROJECTS: Project[] = [
   },
   {
     title: 'Field Guides',
-    description: 'Three interactive learning sites on one shared app. The Java Field Guide follows UIU’s OOP courses (CSE 1115/1116) and grew out of the notes I wrote for classmates; the ML Field Guide goes from Python to PyTorch; the AI Engineering guide goes from JavaScript to a React + FastAPI app. Every code block runs in the browser, the output shown is real captured output, and each guide has a rail map of progress, a glossary and Ctrl+K search.',
+    description: 'Three interactive learning sites on one shared app. The Java Field Guide follows UIU’s OOP courses (CSE 1115/1116) and grew out of the notes I wrote for classmates; the ML Field Guide goes from Python to PyTorch; the AI Engineering guide goes from JavaScript to a React + FastAPI app. Every code block runs in the browser, the output shown is real captured output, and each guide has a rail map of progress, a glossary and Ctrl+K search. The ML Field Guide is a work in progress and is archived on Zenodo (v0.1.0, DOI 10.5281/zenodo.24795720).',
     tags: ['React', 'TypeScript', 'Vite', 'Java', 'Python', 'Teaching'],
     link: 'https://spicyfalcon619.github.io/java-field-guide/',
     linkText: 'Java Field Guide',
