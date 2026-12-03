@@ -18,7 +18,7 @@ const INTERESTS = [
 ];
 
 const HIGHLIGHTS = [
-  { icon: TrophyIcon, text: 'Finalist (Final Round) at the International AI Builders Congress 2026 with Team_Anomaly, for Shetu — an AI copilot that keeps a job safe through leave, where the AI proposes, nine rules check and people decide' },
+  { icon: TrophyIcon, text: 'Finalist (Final Round) at the International AI Builders Congress 2026 with Team_Anomaly, for Shetu — an AI copilot that keeps a job safe through leave, where the AI proposes, ten rules check and people decide' },
   { icon: TrophyIcon, text: 'Selected as Undergraduate Assistant (UGA) in the CSE department at UIU — supporting students in lab courses since July 2026, starting with the Database Management System Lab' },
   { icon: PinIcon, text: 'Built Nestly with three teammates — a housing & flatmate-matching platform for UIU students on Next.js and Supabase; the project I\'m proudest of, and a fully original idea' },
   { icon: CapIcon, text: 'Teach through three interactive Field Guides (Java, ML, AI Engineering) where every example runs in the browser; the Java one follows UIU\'s OOP courses' },

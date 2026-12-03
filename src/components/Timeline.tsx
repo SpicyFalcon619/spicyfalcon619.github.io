@@ -7,7 +7,7 @@ const ENTRIES = [
     date: 'Nov 2026',
     title: 'International AI Builders Congress 2026 — Final Round',
     org: 'Team_Anomaly, InfraSphere AI domain',
-    body: 'Selected for the Final Round (Congress Day, 26 Dec 2026, DIU Ashulia) with Shetu: an AI copilot that keeps a job safe through leave, where the AI proposes, nine rules check and people decide.',
+    body: 'Selected for the Final Round (Congress Day, 26 Dec 2026, DIU Ashulia) with Shetu: an AI copilot that keeps a job safe through leave, where the AI proposes, ten rules check and people decide.',
     tags: ['AI', 'Competition', 'Finalist'],
   },
   {
