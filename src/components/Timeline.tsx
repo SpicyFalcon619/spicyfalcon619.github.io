@@ -6,7 +6,7 @@ const ENTRIES = [
   {
     date: 'Nov 2026',
     title: 'International AI Builders Congress 2026 — Final Round',
-    org: 'Team_Anomaly, InfraSphere AI domain',
+    org: 'Team_Anomaly, InfraSphere domain, Human+AI challenge',
     body: 'Selected for the Final Round (Congress Day, 26 Dec 2026, DIU Ashulia) with Shetu: an AI copilot that keeps a job safe through leave, where the AI proposes, ten rules check and people decide.',
     tags: ['AI', 'Competition', 'Finalist'],
   },
@@ -32,7 +32,7 @@ const ENTRIES = [
     tags: null as string[] | null,
   },
   {
-    date: '2024 — Present',
+    date: '2024 — Expected 2028',
     title: 'BSc in Computer Science & Engineering',
     org: 'United International University',
     body: '3rd year, 8th trimester. Every course is archived in Drawer 378.',

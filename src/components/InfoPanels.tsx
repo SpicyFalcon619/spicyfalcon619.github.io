@@ -13,7 +13,7 @@ const TECH = [
 ];
 
 const INTERESTS = [
-  { area: 'AI and Machine Learning', topics: ['Machine learning', 'Large language models', 'Applied AI with people in the loop', 'NLP for Bangla and Banglish'] },
+  { area: 'AI and Machine Learning', topics: ['Machine learning', 'Data science', 'Large language models', 'Applied AI with people in the loop', 'NLP for Bangla and Banglish'] },
   { area: 'Human-Computer Interaction', topics: ['Human-centred AI', 'Explainable and controllable AI', 'Interactive ML'] },
 ];
 
