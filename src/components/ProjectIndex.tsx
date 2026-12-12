@@ -23,7 +23,7 @@ const PROJECTS: Project[] = [
     tags: ['AI', 'FastAPI', 'Next.js', 'PostgreSQL', 'Team project', 'Finalist'],
     link: 'https://shetu-congress.vercel.app',
     linkText: 'View Live Demo',
-    repoLink: 'https://github.com/SpicyFalcon619/shetu-congress',
+    repoLink: 'https://github.com/team-anomaly-ai/shetu-congress',
     icon: GlobeIcon,
   },
   {
