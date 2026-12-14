@@ -1,19 +1,25 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useSyncExternalStore } from 'react';
+
+// Only for a mouse or trackpad. False on the server and on touch screens.
+const FINE = '(pointer: fine)';
+const watch = (changed: () => void) => {
+  const mq = window.matchMedia(FINE);
+  mq.addEventListener('change', changed);
+  return () => mq.removeEventListener('change', changed);
+};
 
 export default function CustomCursor() {
-  const [active, setActive] = useState(false);
+  const active = useSyncExternalStore(watch, () => window.matchMedia(FINE).matches, () => false);
   const wrapRef = useRef<HTMLDivElement>(null);
   const posRef = useRef({ x: 0, y: 0 });
   const downRef = useRef(false);
 
   useEffect(() => {
-    const mq = window.matchMedia('(pointer: fine)');
-    if (!mq.matches) return;
+    if (!active) return;
 
     document.documentElement.classList.add('has-custom-cursor');
-    setActive(true);
 
     const apply = () => {
       if (!wrapRef.current) return;
@@ -39,7 +45,7 @@ export default function CustomCursor() {
       window.removeEventListener('mousedown', onDown);
       window.removeEventListener('mouseup', onUp);
     };
-  }, []);
+  }, [active]);
 
   if (!active) return null;
 

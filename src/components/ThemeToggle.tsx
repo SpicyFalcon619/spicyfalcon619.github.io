@@ -1,16 +1,15 @@
 'use client';
 
 import { useTheme } from 'next-themes';
-import { useEffect, useState } from 'react';
+import { useSyncExternalStore } from 'react';
 import { motion } from 'framer-motion';
+
+const never = () => () => {};
 
 export default function ThemeToggle() {
   const { setTheme, resolvedTheme } = useTheme();
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => {
-    setMounted(true);
-  }, []);
+  // false while the server renders and during hydration, true afterwards: the theme is only known in the browser
+  const mounted = useSyncExternalStore(never, () => true, () => false);
 
   if (!mounted) {
     return (
