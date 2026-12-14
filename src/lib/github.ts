@@ -38,6 +38,12 @@ export async function getContributions(): Promise<ContributionData> {
     const totalMatch = html.match(/(\d[\d,]*)\s*\n?\s*contributions?/);
     const total = totalMatch ? parseInt(totalMatch[1].replace(/,/g, ''), 10) : 0;
 
+    // each day's number is in a separate <tool-tip for="..."> label: "71 contributions on December 14th."
+    const counts = new Map<string, number>();
+    for (const m of html.matchAll(/<tool-tip\b[^>]*for="(contribution-day-component-\d+-\d+)"[^>]*>\s*(No|[\d,]+) contributions?/g)) {
+      counts.set(m[1], m[2] === 'No' ? 0 : parseInt(m[2].replace(/,/g, ''), 10));
+    }
+
     const tdMatches = html.match(/<td\b[^>]*class="ContributionCalendar-day"[^>]*>/g) || [];
     const days: ContributionDay[] = [];
     let maxCol = 0;
@@ -50,7 +56,8 @@ export async function getContributions(): Promise<ContributionData> {
       const row = parseInt(idMatch[1], 10);
       const col = parseInt(idMatch[2], 10);
       if (col > maxCol) maxCol = col;
-      days.push({ date: dateMatch[1], level: parseInt(levelMatch[1], 10), row, col });
+      const count = counts.get(`contribution-day-component-${row}-${col}`);
+      days.push({ date: dateMatch[1], level: parseInt(levelMatch[1], 10), row, col, count });
     }
 
     if (!days.length) return EMPTY_CONTRIBUTIONS;
