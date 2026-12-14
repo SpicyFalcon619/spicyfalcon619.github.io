@@ -75,7 +75,7 @@ export default function Hero({ githubStats }: { githubStats: GitHubStats }) {
         >
           <div className="profile-header">
             <div className="profile-photo-round">
-              <Image src="/assets/avatar.jpg" alt="Ahmad Maruf Hossain" fill sizes="104px" priority />
+              <Image src="/assets/avatar-web.jpg" alt="Ahmad Maruf Hossain" fill sizes="104px" priority />
             </div>
             <div>
               <div className="profile-name-line">Ahmad Maruf Hossain</div>
