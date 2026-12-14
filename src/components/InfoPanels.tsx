@@ -82,8 +82,8 @@ export default function InfoPanels({ githubStats, contributions }: { githubStats
           <div className="now-learning">
             <SparkIcon size={20} />
             <div>
-              <div className="award-title">Currently learning: Deep learning with PyTorch</div>
-              <div className="award-sub muted">Python, NumPy, Pandas and classical ML done; next, React + FastAPI apps with a model behind them</div>
+              <div className="award-title">Currently learning: Deep learning with PyTorch, and React</div>
+              <div className="award-sub muted">Python, NumPy, pandas, classical ML basics and JavaScript done; next, FastAPI apps with a model behind them</div>
             </div>
           </div>
           <a className="text-link small" href="https://spicyfalcon619.github.io/ml-research-journey/" target="_blank" rel="noreferrer">Open the ML Field Guide &rarr;</a>
