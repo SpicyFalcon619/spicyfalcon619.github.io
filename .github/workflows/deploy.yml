@@ -1,12 +1,13 @@
 name: Deploy to GitHub Pages
 
 # Builds the static site and publishes it to https://spicyfalcon619.github.io.
-# It also runs every day, so the GitHub stats and contribution heatmap stay fresh.
+# The page fetches the current contribution calendar itself; these scheduled builds keep the built-in copy and
+# the repo stats reasonably fresh (GitHub often starts scheduled runs hours late).
 on:
   push:
     branches: [main]
   schedule:
-    - cron: "0 3 * * *"
+    - cron: "23 */6 * * *"
   workflow_dispatch:
 
 permissions:

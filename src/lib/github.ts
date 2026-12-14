@@ -20,7 +20,7 @@ function timeAgo(dateStr: string): string {
   return `${months}mo ago`;
 }
 
-export type ContributionDay = { date: string; level: number; row: number; col: number };
+export type ContributionDay = { date: string; level: number; row: number; col: number; count?: number };
 export type ContributionData = { weeks: number; total: number; days: ContributionDay[] };
 
 const EMPTY_CONTRIBUTIONS: ContributionData = { weeks: 0, total: 0, days: [] };

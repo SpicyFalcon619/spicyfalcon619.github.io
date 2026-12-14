@@ -3,6 +3,7 @@
 import ScrollReveal from './ScrollReveal';
 import { TrophyIcon, SparkIcon, GitHubIcon, CapIcon, PinIcon, JoystickIcon } from './Icons';
 import GitHubHeatmap from './GitHubHeatmap';
+import { useLiveContributions } from '@/lib/useLiveContributions';
 import type { GitHubStats, ContributionData } from '@/lib/github';
 
 const TECH = [
@@ -28,6 +29,7 @@ const HIGHLIGHTS = [
 ];
 
 export default function InfoPanels({ githubStats, contributions }: { githubStats: GitHubStats; contributions: ContributionData }) {
+  const activity = useLiveContributions(contributions);
   return (
     <ScrollReveal id="profile" className="container">
       <div className="panel-row">
@@ -87,7 +89,7 @@ export default function InfoPanels({ githubStats, contributions }: { githubStats
           <a className="text-link small" href="https://spicyfalcon619.github.io/ml-research-journey/" target="_blank" rel="noreferrer">Open the ML Field Guide &rarr;</a>
         </div>
 
-        <GitHubHeatmap data={contributions} />
+        <GitHubHeatmap data={activity.data} />
 
         <div className="github-live">
           <GitHubIcon size={16} />
@@ -95,7 +97,7 @@ export default function InfoPanels({ githubStats, contributions }: { githubStats
           <span className="dot-sep">&middot;</span>
           <span>mostly {githubStats.topLanguages.slice(0, 2).join(' & ')}</span>
           <span className="dot-sep">&middot;</span>
-          <span>active {githubStats.lastActive}</span>
+          <span>active {activity.lastActive ?? githubStats.lastActive}</span>
         </div>
       </div>
     </ScrollReveal>

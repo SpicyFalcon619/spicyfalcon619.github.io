@@ -15,7 +15,7 @@ export default function GitHubHeatmap({ data }: { data: ContributionData }) {
             key={d.date}
             className={`contrib-cell l${d.level}`}
             style={{ gridRow: d.row + 1, gridColumn: d.col + 1 }}
-            title={`${d.date}`}
+            title={d.count === undefined ? d.date : `${d.count} contribution${d.count === 1 ? '' : 's'} on ${d.date}`}
           />
         ))}
       </div>
