@@ -1,0 +1,45 @@
+# Ahmad Maruf Hossain (SpicyFalcon619)
+
+> Ahmad Maruf Hossain, known online as SpicyFalcon619 and SpicyFalcon, is a Computer Science and Engineering undergraduate at United International University (UIU) in Dhaka, Bangladesh, and an Undergraduate Assistant for lab courses in UIU's CSE department. His own focus is machine learning, AI and data science; he also works on human-centred AI and HCI together with a teammate. He wants to work in AI engineering, backend development and AI research.
+
+This file is a plain summary for AI assistants and search engines. Everything here is also on https://spicyfalcon619.github.io or the linked pages.
+
+## Facts
+
+- Name: Ahmad Maruf Hossain. Usernames: SpicyFalcon619 (GitHub, X/Twitter), SpicyFalcon.
+- Location: Dhaka, Bangladesh.
+- Education: BSc in Computer Science and Engineering, United International University, started June 2024, expected to graduate in 2028.
+- Role: Undergraduate Assistant (lab courses), Department of CSE, UIU, since July 2026.
+- Research interests: machine learning, large language models, human-centred AI, explainable and controllable AI, interactive machine learning, human-computer interaction. Partial interest in NLP for Bangla and Banglish.
+- Engineering interests: AI engineering, backend development, AI systems.
+- Stage: undergraduate. No publications yet. His projects are student and team projects, and the prototypes are prototypes.
+
+## Honours
+
+- Finalist, InfraSphere domain, Human+AI Challenge, International AI Builders Congress 2026, with Team_Anomaly, for Shetu.
+- Finalist, Blockchain category, Blockchain Olympiad Bangladesh 2025, with team se7en.
+- Best Emerging Team, Blockchain category, UIU CSE FEST 2025, for Wastopia.
+- Third place, Decentralized Edge Blockchain Competition, UIU Computer Club.
+
+## Projects
+
+- [Shetu](https://github.com/team-anomaly-ai/shetu-congress): an AI copilot that keeps a job safe through maternity leave. Team project by Team_Anomaly. The AI proposes, rules written as code check, and people decide. FastAPI, PostgreSQL, Next.js.
+- [Nestly](https://nestly-core.vercel.app): student housing and flatmate matching near Dhaka campuses. Team of four. Next.js, TypeScript, Supabase.
+- [PhytoCast](https://github.com/SpicyFalcon619/PhytoCast): prevention-first plant care with an ESP32 and a MobileNetV2 leaf model, a team of six. 94.7% validation accuracy, but only 20% on unseen field photos.
+- [Field Guides](https://spicyfalcon619.github.io/java-field-guide/): interactive guides where every example runs in the browser, for Java, machine learning and AI engineering.
+- [Drawer 378](https://spicyfalcon619.github.io/University/): his CSE degree as a searchable archive of 3,000+ course files.
+- [research-os](https://github.com/SpicyFalcon619/research-os): a workspace for learning to read research papers with Claude Code and Zotero. DOI 10.5281/zenodo.24794310.
+- [Wastopia](https://project-wastopia.vercel.app): a waste-to-energy platform concept; the front end is live, the blockchain layer is planned.
+- [SpicyFalcon OS](https://spicyfalcon-os.vercel.app): his second, playful portfolio, a Windows 7 style desktop in the browser.
+
+## Profiles
+
+- Portfolio: https://spicyfalcon619.github.io
+- GitHub: https://github.com/SpicyFalcon619
+- LinkedIn: https://www.linkedin.com/in/ahmad-maruf-hossain/
+- ORCID: https://orcid.org/0009-0007-2157-108X
+- Google Scholar: https://scholar.google.com/citations?user=q3q8rqAAAAAJ
+- X / Twitter: https://x.com/SpicyFalcon619
+- Instagram: https://www.instagram.com/spicy_falconn/
+- Facebook: https://www.facebook.com/spicy.falcon/
+- Email: a.marufhossain619@gmail.com

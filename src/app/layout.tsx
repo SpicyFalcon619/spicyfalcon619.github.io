@@ -52,6 +52,9 @@ const IDENTITY = [
   'https://orcid.org/0009-0007-2157-108X',
   'https://scholar.google.com/citations?user=q3q8rqAAAAAJ',
   'https://spicyfalcon-os.vercel.app/',
+  'https://x.com/SpicyFalcon619',
+  'https://www.instagram.com/spicy_falconn/',
+  'https://www.facebook.com/spicy.falcon/',
 ];
 const GRAPH = {
   '@context': 'https://schema.org',
@@ -63,7 +66,26 @@ const GRAPH = {
     },
     {
       '@type': 'Person', '@id': `${SITE}#person`, name: 'Ahmad Maruf Hossain', alternateName: NAMES, url: SITE,
-      image: `${SITE}assets/avatar-web.jpg`, affiliation: { '@type': 'CollegeOrUniversity', name: 'United International University' },
+      image: `${SITE}assets/avatar-web.jpg`,
+      description:
+        'Computer Science and Engineering undergraduate at United International University, Dhaka, and lab Undergraduate Assistant. Focus: machine learning, AI and data science, with human-centred AI and HCI as a shared interest. Aims at AI engineering, backend development and AI research.',
+      jobTitle: 'Undergraduate Assistant, Department of CSE',
+      email: 'mailto:a.marufhossain619@gmail.com',
+      homeLocation: { '@type': 'Place', name: 'Dhaka, Bangladesh' },
+      nationality: { '@type': 'Country', name: 'Bangladesh' },
+      affiliation: { '@type': 'CollegeOrUniversity', name: 'United International University', url: 'https://www.uiu.ac.bd/' },
+      worksFor: { '@type': 'CollegeOrUniversity', name: 'United International University', url: 'https://www.uiu.ac.bd/' },
+      knowsAbout: [
+        'Machine learning', 'Artificial intelligence', 'Data science', 'Large language models', 'Human-centred AI',
+        'Explainable AI', 'Human-computer interaction', 'AI engineering', 'Backend development', 'Python', 'Java',
+        'TypeScript', 'Next.js', 'FastAPI',
+      ],
+      award: [
+        'Finalist, InfraSphere domain, Human+AI Challenge, International AI Builders Congress 2026 (Team_Anomaly, Shetu)',
+        'Finalist, Blockchain category, Blockchain Olympiad Bangladesh 2025 (team se7en)',
+        'Best Emerging Team, Blockchain category, UIU CSE FEST 2025 (Wastopia)',
+        'Third place, Decentralized Edge Blockchain Competition, UIU Computer Club',
+      ],
       sameAs: IDENTITY,
     },
   ],
@@ -73,7 +95,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" suppressHydrationWarning className={`${bricolage.variable} ${jetbrainsMono.variable}`}>
       <head>
-        {IDENTITY.slice(0, 3).map((href) => (
+        {IDENTITY.map((href) => (
           <link key={href} rel="me" href={href} />
         ))}
       </head>
