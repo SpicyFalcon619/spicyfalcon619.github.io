@@ -21,7 +21,7 @@ export default async function HomePage() {
         <ContactCTA />
       </main>
 
-      <footer>&copy; 2026 Ahmad Maruf Hossain — built with Next.js</footer>
+      <footer>&copy; 2026 Ahmad Maruf Hossain, also known as SpicyFalcon619 and SpicyFalcon — built with Next.js</footer>
     </>
   );
 }
