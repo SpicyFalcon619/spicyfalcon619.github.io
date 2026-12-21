@@ -7,6 +7,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: 'https://spicyfalcon619.github.io/java-field-guide/', changeFrequency: 'monthly', priority: 0.8 },
     { url: 'https://spicyfalcon619.github.io/ml-research-journey/', changeFrequency: 'monthly', priority: 0.8 },
     { url: 'https://spicyfalcon619.github.io/ai-engineering-journey/', changeFrequency: 'monthly', priority: 0.8 },
-    { url: 'https://spicyfalcon619.github.io/University/', changeFrequency: 'monthly', priority: 0.8 },
   ];
 }
