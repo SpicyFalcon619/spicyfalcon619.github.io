@@ -1,6 +1,6 @@
 # Ahmad Maruf Hossain: Portfolio
 
-The personal portfolio of **Ahmad Maruf Hossain (SpicyFalcon619)**: a CSE undergraduate at United International University, Undergraduate Assistant in the CSE department's lab courses, and builder of Nestly, the Field Guides and Drawer 378.
+The personal portfolio of **Ahmad Maruf Hossain (SpicyFalcon619)**: a CSE undergraduate at United International University, Undergraduate Assistant in the CSE department's lab courses, and builder of Nestly, Otium, the Field Guides and Drawer 378.
 
 **[spicyfalcon619.github.io](https://spicyfalcon619.github.io)** · [Resume (PDF)](https://spicyfalcon619.github.io/resume.pdf) · [Desktop-style version](https://spicyfalcon-os.vercel.app)
 
@@ -13,7 +13,7 @@ The personal portfolio of **Ahmad Maruf Hossain (SpicyFalcon619)**: a CSE underg
 | Section | Contents |
 |---|---|
 | **Home** | Name, focus, links (GitHub, LinkedIn, email) and a profile card with live GitHub numbers |
-| **Selected Work** | Twelve projects in an index: pick one to read what it does, its stack, and its live link or repository |
+| **Selected Work** | Thirteen projects in an index: pick one to read what it does, its stack, and its live link or repository |
 | **Profile** | About, highlights, the full tech stack, and a GitHub contribution heatmap built from real data |
 | **Timeline** | Milestones: the UGA role, competitions, education |
 | **Contact** | Email, a contact form and social links |
@@ -30,7 +30,7 @@ The personal portfolio of **Ahmad Maruf Hossain (SpicyFalcon619)**: a CSE underg
 
 | | |
 |---|---|
-| Framework | Next.js 15 (App Router), React 19, TypeScript |
+| Framework | Next.js 16 (App Router), React 19, TypeScript |
 | Styling | Plain CSS with custom properties; no utility framework |
 | Motion | Framer Motion, `react-type-animation` |
 | Fonts | Bricolage Grotesque and JetBrains Mono via `next/font` |
@@ -46,7 +46,7 @@ npm run dev        # http://localhost:3000
 npm run build      # static site in out/
 ```
 
-Node.js 18 or newer. No environment variables are needed; GitHub data comes from public endpoints. Pushing to `main` deploys automatically.
+Node.js 20.9 or newer. No environment variables are needed; GitHub data comes from public endpoints. Pushing to `main` deploys automatically.
 
 ## Project structure
 

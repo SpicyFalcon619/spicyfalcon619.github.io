@@ -150,3 +150,12 @@ export function CloseIcon({ size = 18, className }: IconProps) {
     </svg>
   );
 }
+
+export function PlayIcon({ size = 16, className }: IconProps) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" className={className} {...base}>
+      <rect x="3.5" y="5" width="17" height="14" rx="2.5" />
+      <path d="M10.2 9.2v5.6l4.6-2.8z" />
+    </svg>
+  );
+}

@@ -5,13 +5,19 @@ import { motion } from 'framer-motion';
 import { TypeAnimation } from 'react-type-animation';
 import ScrollReveal from './ScrollReveal';
 import MagneticButton from './MagneticButton';
+import { PROJECTS } from './ProjectIndex';
+import { TECH } from './InfoPanels';
+import { useLessMotion } from '@/lib/useLessMotion';
 import {
   GitHubIcon, LinkedInIcon, InstagramIcon, MailIcon,
   PinIcon, CompassIcon, LayersIcon, CodeIcon, CapIcon, GlobeIcon, SparkIcon,
 } from './Icons';
 import type { GitHubStats } from '@/lib/github';
 
+const TAGLINE = 'Self-taught coder going deep on machine learning and AI, with Linux and systems programming along the way.';
+
 export default function Hero({ githubStats }: { githubStats: GitHubStats }) {
+  const lessMotion = useLessMotion();
   return (
     <ScrollReveal id="hero" className="hero-v3 container" direction="none">
       <div className="hero-grid">
@@ -26,13 +32,12 @@ export default function Hero({ githubStats }: { githubStats: GitHubStats }) {
           <p className="hero-tagline-v3">
             <span className="tagline-handle">SpicyFalcon619</span>
             <span className="tagline-sep">&mdash;</span>
-            <TypeAnimation
-              sequence={['Self-taught coder going deep on machine learning and AI, with Linux and systems programming along the way.', 1000]}
-              wrapper="span"
-              speed={70}
-              cursor={false}
-            />
-            <span className="type-caret">|</span>
+            {lessMotion ? <span>{TAGLINE}</span> : (
+              <>
+                <TypeAnimation sequence={[TAGLINE, 1000]} wrapper="span" speed={70} cursor={false} />
+                <span className="type-caret">|</span>
+              </>
+            )}
           </p>
 
           <div className="hero-tags">
@@ -133,7 +138,7 @@ export default function Hero({ githubStats }: { githubStats: GitHubStats }) {
       <div className="stats-row">
         <div className="stat-tile">
           <LayersIcon />
-          <div className="stat-num">12</div>
+          <div className="stat-num">{PROJECTS.length}</div>
           <div className="stat-label">Projects Shipped</div>
         </div>
         <div className="stat-tile">
@@ -143,7 +148,7 @@ export default function Hero({ githubStats }: { githubStats: GitHubStats }) {
         </div>
         <div className="stat-tile">
           <CodeIcon />
-          <div className="stat-num">27</div>
+          <div className="stat-num">{TECH.length}</div>
           <div className="stat-label">Languages &amp; Tools</div>
         </div>
       </div>

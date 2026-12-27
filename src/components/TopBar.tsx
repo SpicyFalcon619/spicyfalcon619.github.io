@@ -42,13 +42,13 @@ export default function TopBar() {
 
   const scrollTo = (id: string) => {
     const el = document.getElementById(id);
-    if (el) window.scrollTo({ top: el.offsetTop - 24, behavior: 'smooth' });
+    if (el) window.scrollTo({ top: el.offsetTop - 24, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     setMenuOpen(false);
   };
 
   return (
     <header className={`topbar${scrolled ? ' scrolled' : ''}`}>
-      <button className="topbar-mark" onClick={() => scrollTo('hero')} aria-label="Back to top">
+      <button className="topbar-mark" onClick={() => scrollTo('hero')} aria-label="AMH, back to top">
         <span className="dot" />
         AMH
       </button>

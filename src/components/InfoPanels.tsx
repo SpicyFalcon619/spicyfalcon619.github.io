@@ -6,7 +6,7 @@ import GitHubHeatmap from './GitHubHeatmap';
 import { useLiveContributions } from '@/lib/useLiveContributions';
 import type { GitHubStats, ContributionData } from '@/lib/github';
 
-const TECH = [
+export const TECH = [
   'C', 'C++', 'Java', 'Python', 'TypeScript', 'JavaScript', 'SQL', 'PHP',
   'React', 'Next.js', 'Vite', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'MySQL', 'SQLite / Turso',
   'NumPy', 'Pandas', 'scikit-learn', 'PyTorch', 'Flask', 'ESP32',
@@ -22,9 +22,10 @@ const HIGHLIGHTS = [
   { icon: TrophyIcon, text: 'Finalist (Final Round) at the International AI Builders Congress 2026 with Team_Anomaly, for Shetu — an AI copilot that keeps a job safe through leave, where the AI proposes, twelve rules check and people decide' },
   { icon: TrophyIcon, text: 'Selected as Undergraduate Assistant (UGA) in the CSE department at UIU — supporting students in lab courses since July 2026, starting with the Database Management System Lab' },
   { icon: PinIcon, text: 'Built Nestly with three teammates — a housing & flatmate-matching platform for UIU students on Next.js and Supabase; the project I\'m proudest of, and a fully original idea' },
+  { icon: SparkIcon, text: 'Made Otium, a native Windows app that keeps films, series, anime, games and music in one library; it is in the Microsoft Store and open source' },
   { icon: CapIcon, text: 'Teach through three interactive Field Guides (Java, ML, AI Engineering) where every example runs in the browser; the Java one follows UIU\'s OOP courses' },
   { icon: SparkIcon, text: 'Published Drawer 378 — my whole degree (3,000+ files, 37 courses) as a searchable archive that juniors use for past papers and slides' },
-  { icon: TrophyIcon, text: 'Won "Best Emerging Team" at UIU CSE FEST 2025 with Wastopia, a blockchain waste-tracking platform' },
+  { icon: TrophyIcon, text: 'Won "Best Emerging Team" at UIU CSE FEST 2025 with Wastopia, the concept for a blockchain waste-tracking platform' },
   { icon: JoystickIcon, text: 'Off the keyboard: casual gaming (Valorant Gold 3 among others), Rubik’s cubes, tuning Arch Linux + Hyprland' },
 ];
 

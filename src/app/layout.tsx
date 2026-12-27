@@ -102,8 +102,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body suppressHydrationWarning>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(GRAPH) }} />
         <ThemeProvider attribute="class" defaultTheme="dark" enableSystem>
-          <ClientEffects />
-          {children}
+          <ClientEffects>{children}</ClientEffects>
         </ThemeProvider>
       </body>
     </html>
