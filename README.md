@@ -114,7 +114,7 @@ flowchart LR
 
 - **Neo-brutalist on purpose.** Solid panels, 2 px borders, hard shadows, square corners. Glass, bento grids and particle backgrounds were tried first, and dropped because they looked like everybody else's.
 - **The work comes first.** Real screenshots, not icons. Text in one or two sentences, not one long paragraph.
-- **Dark and light**, with no flash of the wrong theme while loading.
+- **Dark and light**, with no flash of the wrong theme while loading. The dark theme keeps the same blue but gives its shadows and borders quieter shades of it, so it is easy on the eyes.
 - **Made for phones too.** On a narrow screen a project's details open right under its row, and the page never scrolls sideways, down to 320 px.
 - **Keyboard and motion.** Everything can be reached with <kbd>Tab</kbd>, the arrow keys turn the pictures and <kbd>Esc</kbd> closes them. Movement stops for people who ask their system for less of it.
 
