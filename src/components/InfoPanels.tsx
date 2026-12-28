@@ -6,12 +6,14 @@ import GitHubHeatmap from './GitHubHeatmap';
 import { useLiveContributions } from '@/lib/useLiveContributions';
 import type { GitHubStats, ContributionData } from '@/lib/github';
 
-export const TECH = [
-  'C', 'C++', 'Java', 'Python', 'TypeScript', 'JavaScript', 'SQL', 'PHP',
-  'React', 'Next.js', 'Vite', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'MySQL', 'SQLite / Turso',
-  'NumPy', 'Pandas', 'scikit-learn', 'PyTorch', 'Flask', 'ESP32',
-  'Playwright', 'GitHub Actions', 'Git', 'Linux (Arch)', 'Hyprland',
+const TECH_GROUPS = [
+  { area: 'Languages', items: ['C', 'C++', 'Java', 'Python', 'TypeScript', 'JavaScript', 'SQL', 'PHP'] },
+  { area: 'Data and machine learning', items: ['NumPy', 'Pandas', 'scikit-learn', 'PyTorch'] },
+  { area: 'Web and backend', items: ['React', 'Next.js', 'Vite', 'Tailwind CSS', 'Flask', 'Supabase'] },
+  { area: 'Databases', items: ['PostgreSQL', 'MySQL', 'SQLite / Turso'] },
+  { area: 'Tools and systems', items: ['Git', 'GitHub Actions', 'Playwright', 'ESP32', 'Linux (Arch)', 'Hyprland'] },
 ];
+export const TECH = TECH_GROUPS.flatMap((g) => g.items);
 
 const INTERESTS = [
   { area: 'AI and Machine Learning', topics: ['Machine learning', 'Data science', 'Large language models', 'Applied AI with people in the loop', 'NLP for Bangla and Banglish'] },
@@ -35,7 +37,7 @@ export default function InfoPanels({ githubStats, contributions }: { githubStats
     <ScrollReveal id="profile" className="container">
       <div className="panel-row">
         <div className="info-panel-v3">
-          <h3 className="panel-title">About</h3>
+          <h2 className="panel-title">About</h2>
           <p className="about-p">
             I&apos;m <strong>SpicyFalcon619</strong> — a CSE undergrad at United International University (3rd year, 8th trimester) and an Undergraduate Assistant in the CSE department&apos;s lab courses. I build complete, working products, teach what I learn through interactive guides, and am going deep on machine learning &amp; AI.
           </p>
@@ -50,24 +52,27 @@ export default function InfoPanels({ githubStats, contributions }: { githubStats
         </div>
 
         <div className="info-panel-v3">
-          <h3 className="panel-title">Tech Stack</h3>
-          <div className="tech-grid">
-            {TECH.map((t) => (
-              <span className="tag" key={t}>{t}</span>
-            ))}
-          </div>
+          <h2 className="panel-title">Tech Stack</h2>
+          {TECH_GROUPS.map((g) => (
+            <div className="tech-group" key={g.area}>
+              <h3>{g.area}</h3>
+              <div className="tech-grid">
+                {g.items.map((t) => <span className="tag" key={t}>{t}</span>)}
+              </div>
+            </div>
+          ))}
         </div>
       </div>
 
       <div className="interests-panel" id="research">
-        <h3 className="panel-title">Research Interests</h3>
+        <h2 className="panel-title">Research Interests</h2>
         <p className="interests-lead">
           I want to work on <strong>AI that people can understand and stay in control of</strong>, from how it explains itself to how it handles Bangla and code-mixed Banglish. My blockchain work (finalist at Blockchain Olympiad Bangladesh 2025, third at the UIU Computer Club competition, best emerging team at UIU CSE FEST 2025) is where I started.
         </p>
         <div className="interest-grid">
           {INTERESTS.map((g) => (
             <div className="interest-group" key={g.area}>
-              <h4>{g.area}</h4>
+              <h3>{g.area}</h3>
               <div className="tech-grid">
                 {g.topics.map((t) => (
                   <span className="tag" key={t}>{t}</span>

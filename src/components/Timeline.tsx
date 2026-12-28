@@ -28,7 +28,7 @@ const ENTRIES = [
     date: 'Jan 2025',
     title: 'UIU CSE FEST 2025 — Best Emerging Team',
     org: 'Blockchain Category',
-    body: 'Won with Wastopia, a blockchain-based waste-tracking & incentive platform.',
+    body: 'Won with Wastopia, the concept for a blockchain-based waste-tracking & incentive platform.',
     tags: null as string[] | null,
   },
   {

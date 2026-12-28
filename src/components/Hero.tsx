@@ -5,7 +5,7 @@ import { motion } from 'framer-motion';
 import { TypeAnimation } from 'react-type-animation';
 import ScrollReveal from './ScrollReveal';
 import MagneticButton from './MagneticButton';
-import { PROJECTS } from './ProjectIndex';
+import { PROJECT_COUNT } from '@/lib/projects';
 import { TECH } from './InfoPanels';
 import { useLessMotion } from '@/lib/useLessMotion';
 import {
@@ -138,8 +138,8 @@ export default function Hero({ githubStats }: { githubStats: GitHubStats }) {
       <div className="stats-row">
         <div className="stat-tile">
           <LayersIcon />
-          <div className="stat-num">{PROJECTS.length}</div>
-          <div className="stat-label">Projects Shipped</div>
+          <div className="stat-num">{PROJECT_COUNT}</div>
+          <div className="stat-label">Projects</div>
         </div>
         <div className="stat-tile">
           <GitHubIcon />
