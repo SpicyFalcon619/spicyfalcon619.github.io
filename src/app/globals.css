@@ -34,23 +34,26 @@
 }
 
 :root.light {
-  --bg: #f2f4f8;
-  --bg-rgb: 242, 244, 248;
-  --bg-elevated: #ffffff;
-  --fg: #12161d;
-  --muted: #5b6472;
+  /* Light: the dark theme's idea turned over. Paper with a breath of blue, slate lines in place of black ones,
+     and pale shadows, so the accent is the only strong colour. */
+  --bg: #edf0f6;
+  --bg-rgb: 237, 240, 246;
+  --bg-elevated: #f9fafd;
+  --fg: #232d42;
+  --muted: #566178;
 
-  --edge: rgba(18, 22, 29, 0.88);
-  --glass-bg: rgba(18, 22, 29, 0.04);
-  --glass-bg-strong: rgba(18, 22, 29, 0.07);
-  --glass-border: rgba(18, 22, 29, 0.12);
+  --edge: #7a8aa8;
+  --glass-bg: rgba(60, 90, 150, 0.05);
+  --glass-bg-strong: rgba(60, 90, 150, 0.1);
+  --glass-border: rgba(60, 90, 150, 0.18);
 
-  --accent: #2f5fd6;
-  --accent-rgb: 47, 95, 214;
-  --accent-2: #1e3a8a;
-  --accent-2-rgb: 30, 58, 138;
-  --shade: #2f5fd6;
-  --shade-2: #1e3a8a;
+  --accent: #3a62bd;
+  --accent-rgb: 58, 98, 189;
+  --accent-2: #27708e;
+  --accent-2-rgb: 39, 112, 142;
+  --shade: #b5c6ea;
+  --shade-2: #b4d3e1;
+  --cursor-shadow: #b5c6ea;
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
