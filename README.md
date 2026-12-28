@@ -74,7 +74,7 @@ Every project has its own address, so one can be shared directly: [`/#shetu`](ht
 |---|---|---|
 | [Shetu](https://github.com/team-anomaly-ai/shetu-congress) | An AI copilot that keeps a job safe through a long leave | Team_Anomaly |
 | [Nestly](https://github.com/SpicyFalcon619/nestly-core) | Student housing in Dhaka with every bill shown first | Team of four |
-| [Otium](https://github.com/otium-library/otium) | One library for everything you watch, play, read and hear | Me, now with a friend |
+| [Otium](https://github.com/otium-library/otium) | One library for everything you watch, play, read and hear | Started alone, now working as a team |
 | [Field Guides](https://spicyfalcon619.github.io/java-field-guide/) | Interactive guides to Java, machine learning and AI engineering | |
 | [Drawer 378](https://spicyfalcon619.github.io/University/) | My CSE degree as a searchable catalogue | |
 | [PhytoCast](https://github.com/SpicyFalcon619/PhytoCast) | Plant care that acts before the leaf gets sick | Team of six |

@@ -25,7 +25,7 @@ This file is a plain summary for AI assistants and search engines. Everything he
 
 - [Shetu](https://github.com/team-anomaly-ai/shetu-congress): an AI copilot that keeps a job safe through maternity leave. Team project by Team_Anomaly. The AI proposes, rules written as code check, and people decide. FastAPI, PostgreSQL, Next.js.
 - [Nestly](https://nestly-core.vercel.app): student housing and flatmate matching near Dhaka campuses. Team of four. Next.js, TypeScript, Supabase.
-- [Otium](https://otium-library.vercel.app): a native Windows app that keeps films, series, anime, games and music from many services in one library. C# and WinUI 3 with a Python engine. In the Microsoft Store as Otium Library; open source at https://github.com/otium-library/otium, now developed together with a friend.
+- [Otium](https://otium-library.vercel.app): a native Windows app that keeps films, series, anime, games and music from many services in one library. C# and WinUI 3 with a Python engine. In the Microsoft Store as Otium Library; open source at https://github.com/otium-library/otium, started alone, now working as a team.
 - [PhytoCast](https://github.com/SpicyFalcon619/PhytoCast): prevention-first plant care with an ESP32 and a MobileNetV2 leaf model, a team of six. 94.7% validation accuracy, but only 20% on unseen field photos.
 - [Field Guides](https://spicyfalcon619.github.io/java-field-guide/): interactive guides where every example runs in the browser, for Java, machine learning and AI engineering.
 - [Drawer 378](https://spicyfalcon619.github.io/University/): his CSE degree as a searchable archive of 3,000+ course files.

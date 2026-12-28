@@ -70,7 +70,7 @@ export const CASES: CaseStudy[] = [
     id: 'otium',
     title: 'Otium',
     line: 'One library for everything you watch, play, read and hear, as a native Windows app.',
-    by: 'Started by me, now built with a friend',
+    by: 'Started alone, now working as a team',
     problem: 'Films sit on one site, anime on another, games and music on two more, and none of them knows what the others know.',
     built: 'Otium gathers lists, ratings and progress from services such as Simkl, IMDb, Letterboxd, MyAnimeList, AniList, Steam, Epic and Spotify, shows each title once, and says why it suggests the next one. A WinUI 3 window in C# talks to a Python engine that runs on the PC and uses only the standard library, so the library stays on that PC.',
     now: 'In the Microsoft Store as Otium Library, open source, and it updates itself.',
