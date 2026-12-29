@@ -32,7 +32,7 @@ This file is a plain summary for AI assistants and search engines. Everything he
 - [research-os](https://github.com/SpicyFalcon619/research-os): a workspace for learning to read research papers with Claude Code and Zotero. DOI 10.5281/zenodo.24794310.
 - [Wastopia](https://project-wastopia.vercel.app): a waste-to-energy platform concept; the front end is live, the blockchain layer is planned.
 - [SpicyFalcon OS](https://spicyfalcon-os.vercel.app): his second, playful portfolio: a Windows 7 PC from about 2010 rebuilt in the browser with React, with its window manager, programs and the games Windows 7 came with. Code: https://github.com/SpicyFalcon619/spicyfalcon-os.
-- [YT DeepNote](https://github.com/SpicyFalcon619/YT-DeepNote): a Chrome extension for notes beside a YouTube video, where every line keeps its time. Exports to Markdown and Notion.
+- [Notehead](https://github.com/SpicyFalcon619/notehead) (called YT DeepNote until December 2026): a Chrome extension for notes beside a YouTube video, where every line keeps its time. Exports to Markdown and Notion.
 - [ClearPath](https://github.com/SpicyFalcon619/ClearPath): online university clearance in PHP and MySQL, with a PDF certificate at the end.
 - [Mandela Catalogue Field Guide](https://mandela-catalogue.vercel.app): an unofficial interactive guide to an analog horror series, with accounts and an admin area. Next.js and SQLite.
 

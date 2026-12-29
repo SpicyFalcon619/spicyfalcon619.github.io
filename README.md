@@ -79,7 +79,7 @@ Every project has its own address, so one can be shared directly: [`/#shetu`](ht
 | [Drawer 378](https://spicyfalcon619.github.io/University/) | My CSE degree as a searchable catalogue | |
 | [PhytoCast](https://github.com/SpicyFalcon619/PhytoCast) | Plant care that acts before the leaf gets sick | Team of six |
 | [SpicyFalcon OS](https://github.com/SpicyFalcon619/spicyfalcon-os) | A Windows 7 PC from about 2010, in the browser | |
-| [YT DeepNote](https://github.com/SpicyFalcon619/YT-DeepNote) | Notes that remember their moment in the video | |
+| [Notehead](https://github.com/SpicyFalcon619/notehead) | Notes for YouTube that remember their moment in the video | |
 | [ClearPath](https://github.com/SpicyFalcon619/ClearPath) | University clearance online | |
 | [Mandela Catalogue Field Guide](https://github.com/SpicyFalcon619/mandela-catalogue) | An unofficial guide to an analog horror series | |
 | [Wastopia](https://project-wastopia.vercel.app/) | The concept for a blockchain-based waste-tracking platform | Team Se7en |

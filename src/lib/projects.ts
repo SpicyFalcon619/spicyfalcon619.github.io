@@ -163,19 +163,19 @@ export const INDEX: IndexProject[] = [
     ],
   },
   {
-    id: 'yt-deepnote',
-    title: 'YT DeepNote',
+    id: 'notehead',
+    title: 'Notehead',
     line: 'A Chrome extension for notes that remember which moment of the video they are about.',
     points: [
       'Notes sit beside the video, and every line keeps its time. One click goes back to it.',
-      'One key puts the video frame into the note, another quotes the last 15 seconds from the captions.',
+      'One key puts the video frame into the note, another quotes what was just said, in whole sentences.',
       'Export to Markdown, Notion or print. It has no dependencies, and the notes stay in your browser.',
     ],
     tags: ['JavaScript', 'Chrome extension', 'Manifest V3', 'Notion API'],
-    links: [{ href: 'https://github.com/SpicyFalcon619/YT-DeepNote', text: 'Code and install' }],
+    links: [{ href: 'https://github.com/SpicyFalcon619/notehead', text: 'Code and install' }],
     shots: [
-      { file: 'deepnote-notes', w: 1440, h: 810, label: 'Notes', alt: 'A lecture playing with the notes beside it: times in the margin, a video frame and a checklist' },
-      { file: 'deepnote-library', w: 1440, h: 810, label: 'Library', alt: 'The library of all notes, with one opened' },
+      { file: 'notehead-notes', w: 1440, h: 810, label: 'Notes', alt: 'A lecture playing with the notes beside it: times in the margin, a video frame and a checklist' },
+      { file: 'notehead-library', w: 1440, h: 810, label: 'Library', alt: 'The library: the last video with its note, ready to go on, and all the others below' },
     ],
   },
   {
