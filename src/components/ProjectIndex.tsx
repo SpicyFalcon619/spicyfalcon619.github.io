@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { AnimatePresence, motion } from 'framer-motion';
+import { motion } from 'framer-motion';
 import ScrollReveal from './ScrollReveal';
 import Shots from './Shots';
 import { CASES, INDEX, type CaseStudy, type IndexProject, type ProjectLink } from '@/lib/projects';
@@ -101,8 +101,6 @@ export default function ProjectIndex() {
     window.history.replaceState(null, '', `#${INDEX[i].id}`);
   };
 
-  const p = INDEX[active];
-
   return (
     <section id="work" className="container">
       <h2 className="section-title">Selected Work</h2>
@@ -133,18 +131,19 @@ export default function ProjectIndex() {
         </div>
 
         <div className="index-detail" style={{ order: active * 2 + 1 }}>
-          <AnimatePresence mode="wait" initial={false}>
+          {/* Every project is in the page, so search engines and readers without scripts get all of them; only the chosen one shows */}
+          {INDEX.map((p, i) => (
             <motion.div
               key={p.id}
               className="index-detail-card"
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0 }}
-              transition={{ duration: 0.18 }}
+              hidden={active !== i}
+              initial={false}
+              animate={active === i ? { opacity: 1, y: 0 } : { opacity: 0, y: 10 }}
+              transition={{ duration: active === i ? 0.18 : 0 }}
             >
               <Detail project={p} />
             </motion.div>
-          </AnimatePresence>
+          ))}
         </div>
       </div>
     </section>

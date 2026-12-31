@@ -88,6 +88,11 @@ const GRAPH = {
       ],
       sameAs: IDENTITY,
     },
+    {
+      '@type': 'SoftwareApplication', '@id': 'https://otium-library.vercel.app/#app', name: 'Otium', alternateName: 'Otium Library',
+      url: 'https://otium-library.vercel.app/', applicationCategory: 'EntertainmentApplication', operatingSystem: 'Windows 10, Windows 11',
+      contributor: { '@id': `${SITE}#person` },
+    },
   ],
 };
 
